@@ -28,7 +28,7 @@ The test bed was 13 HP switches and a set of Raspberry Pi hosts, with Ryu and Op
 Chapter VII notes one further observation and leaves it open. In the experiments, a nodal angle below 90° belonged to a pair of directly connected nodes, and an angle above 90° belonged to nodes one hop apart. The dissertation suggests using that coupling to place several controllers and to assign switches to them. It does not give a finished algorithm for that assignment. The library classifies an angle. It does not invent the community partition.
 
 ## What the library does
-
+```
 | Role in the control loop | Functions
 | Build the weighted graph | `db_graph_init`, `db_graph_set_edge`, `db_link_weight`, `db_link_weight_324`, `db_graph_set_flow_weights`
 | Laplacian and dual basis | `db_graph_laplacian`, `db_graph_normalized_laplacian`, `db_spectrum_from_graph`
@@ -41,6 +41,7 @@ Chapter VII notes one further observation and leaves it open. In the experiments
 | Where to send the flow | `db_load_balance_path`
 | The 13-node test bed | `db_graph_testbed`, `db_testbed_nodes`
 | Angle observation from Chapter VII | `db_angle_coupling`
+```
 
 Other centrality measures from Chapter II are included because the dissertation compares them with the dual basis: degree, eigenvector centrality of the adjacency matrix, and unweighted betweenness.
 
